@@ -1,0 +1,41 @@
+﻿ID,Title,Text,Category,Label
+1,ISRO launches satellite missions for Earth observation,"The Indian Space Research Organisation (ISRO) conducts satellite missions to collect data for Earth observation, communication, and scientific research.",Science & Technology,REAL
+2,India develops digital payment ecosystem through UPI,"Unified Payments Interface (UPI) has become one of India's major digital payment systems, allowing instant bank transactions through mobile platforms.",Technology,REAL
+3,RBI announces monetary policy decisions,The Reserve Bank of India reviews economic conditions and announces monetary policy decisions based on inflation and growth factors.,Business,REAL
+4,Indian Railways introduces technology improvements,Indian Railways continues implementing digital systems and technology upgrades to improve passenger services and operations.,Government,REAL
+5,India increases renewable energy capacity,India has been expanding solar and renewable energy projects as part of its clean energy development plans.,Environment,REAL
+6,Indian scientists work on advanced research projects,"Research institutions in India continue working on projects in areas such as space, healthcare, and technology.",Science & Technology,REAL
+7,Government launches skill development initiatives,Various government programs focus on improving employment skills and training opportunities for young people.,Education,REAL
+8,Indian startups receive investment support,"Many Indian startups attract investments and develop solutions in technology, healthcare, and financial services.",Business,REAL
+9,India achieves growth in digital services,"Digital services including online banking, e-commerce, and government platforms continue to expand across India.",Technology,REAL
+10,Indian athletes participate in international competitions,Indian sportspersons regularly participate in global competitions representing the country in various sports.,Sports,REAL
+11,India expands highway infrastructure projects,Infrastructure projects are being developed to improve transportation connectivity across different regions of India.,Government,REAL
+12,Indian universities promote research activities,"Higher education institutions in India conduct research programs in science, technology, and other academic fields.",Education,REAL
+13,India focuses on electric vehicle adoption,Electric vehicle adoption is increasing in India with support from manufacturers and government policies.,Technology,REAL
+14,Indian healthcare sector adopts new technologies,Hospitals and healthcare organizations in India are adopting digital health technologies to improve services.,Health,REAL
+15,India launches programs for environmental conservation,"Various environmental initiatives focus on protecting forests, reducing pollution, and promoting sustainability.",Environment,REAL
+16,Indian economy includes multiple growth sectors,"India's economy consists of sectors such as agriculture, manufacturing, services, and technology.",Business,REAL
+17,India improves weather forecasting systems,Indian meteorological organizations use advanced technology to improve weather prediction accuracy.,Science & Technology,REAL
+18,Indian space missions support scientific research,Space missions conducted by India provide valuable information for scientific studies and technological development.,Science & Technology,REAL
+19,Government promotes digital literacy programs,Digital literacy initiatives aim to improve people's ability to use digital services and online platforms.,Education,REAL
+20,India develops new agricultural technologies,Researchers and organizations work on improving farming methods through modern agricultural technologies.,Agriculture,REAL
+21,Viral message claims drinking a special liquid gives instant immunity,A social media message falsely claims that consuming a particular liquid can provide instant immunity against all diseases without medical evidence.,Health,FAKE
+22,Fake post claims government will provide free money to all citizens,A misleading online post falsely claims that the government is giving direct cash payments to every citizen through a registration link.,Government,FAKE
+23,False claim says mobile phones can charge automatically without electricity,A viral claim incorrectly states that smartphones can generate their own power and charge without any external energy source.,Technology,FAKE
+24,Fake news claims a new law bans all internet services,An incorrect message circulating online falsely states that the government has banned internet services across India.,Government,FAKE
+25,False health claim says a home remedy cures serious diseases,A misleading article promotes an unverified home remedy as a guaranteed cure for serious medical conditions.,Health,FAKE
+26,Fake message claims a famous person announced a false statement,A manipulated social media post falsely attributes a statement to a public figure who never made that announcement.,Entertainment,FAKE
+27,False claim says a school exam has been cancelled nationwide,An unverified message falsely announces cancellation of all school examinations across India.,Education,FAKE
+28,Fake post claims a new technology can predict future events,A misleading article falsely claims that a technology can accurately predict all future events.,Science & Technology,FAKE
+29,False viral message claims a bank account will receive free rewards,A fraudulent message falsely promises money rewards from banks in exchange for sharing personal details.,Business,FAKE
+30,Fake article claims a sports match result before the event happens,A false article publishes an imaginary result of a sports event that has not taken place.,Sports,FAKE
+31,False message claims a government scheme provides free expensive devices,A misleading post falsely claims that everyone can receive expensive electronic devices through a government scheme.,Government,FAKE
+32,Fake health article claims a food can replace all medicines,An incorrect health claim states that one food item can replace all medical treatments.,Health,FAKE
+33,False social media post claims a celebrity has joined a fake campaign,A manipulated post falsely connects a celebrity with a campaign or announcement they did not make.,Entertainment,FAKE
+34,Fake news claims a university degree is available without studying,A misleading advertisement falsely promises genuine degrees without attending classes or completing requirements.,Education,FAKE
+35,False claim says artificial intelligence can read everyone's thoughts,A fake technology claim exaggerates AI abilities by falsely stating it can read human thoughts.,Technology,FAKE
+36,Fake article claims instant weight loss without exercise,A misleading health article promotes unrealistic weight loss methods without scientific proof.,Health,FAKE
+37,False message claims a natural disaster warning from an unknown source,A fake alert spreads incorrect information about a disaster without confirmation from official authorities.,Environment,FAKE
+38,Fake post claims a company announced a false product,A misleading social media post falsely announces a product launch that never happened.,Business,FAKE
+39,False sports rumor claims a player retired without confirmation,An unverified message falsely announces the retirement of a sports player.,Sports,FAKE
+40,Fake message claims a government app can provide guaranteed rewards,A false online message promotes a fake application by promising guaranteed benefits.,Government,FAKE

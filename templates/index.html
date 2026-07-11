@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>📰Fake News Detection</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>📰Fake News Detection</h1>
+
+        <p class="subtitle">
+            Verify News. Trust Facts.
+        </p>
+
+        <form method="POST">
+
+            <textarea
+                    name="news"
+                    placeholder="Paste any news article here..."
+                    required></textarea>
+
+            <button type="submit">
+
+                🚀 Analyze News
+
+            </button>
+
+        </form>
+
+        {% if prediction %}
+
+        <div class="result">
+
+            {% if prediction == "REAL" %}
+
+            <div class="real">
+
+                <h2>✅ REAL NEWS</h2>
+
+            </div>
+
+            {% else %}
+
+            <div class="fake">
+
+                <h2>❌ FAKE NEWS</h2>
+
+            </div>
+
+            {% endif %}
+
+            <p class="confidence">
+
+                Confidence
+
+                <br>
+
+                <strong>{{ confidence }}%</strong>
+
+            </p>
+
+            <p class="time">
+
+                Prediction Time
+
+                <br>
+
+                {{ prediction_time }}
+
+            </p>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
